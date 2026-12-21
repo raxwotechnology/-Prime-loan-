@@ -60,7 +60,7 @@ const SystemSettingsSchema = new Schema<ISystemSettings>(
     employeeIDPrefix: { type: String, default: "EMP" },
     paymentIDPrefix: { type: String, default: "PAY" },
     maintenanceMode: { type: Boolean, default: false },
-    receiptHeaderTitle: { type: String, default: "LAEL Investment", trim: true },
+    receiptHeaderTitle: { type: String, default: "Prime Loan", trim: true },
     receiptFooterText: { type: String, default: "Thank You!", trim: true },
     receiptPaperSize: { type: String, enum: ["80mm", "A4"], default: "80mm" },
     showLogoOnReceipt: { type: Boolean, default: true },
