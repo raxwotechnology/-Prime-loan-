@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 export async function GET() {
   return NextResponse.json({
     status: "ok",
-    service: "microfinance-backend",
+    service: "prime-loan-backend",
     timestamp: new Date().toISOString(),
   });
 }

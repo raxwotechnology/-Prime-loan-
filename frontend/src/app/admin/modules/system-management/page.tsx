@@ -365,7 +365,7 @@ export default function SystemManagementHubPage() {
       const a = document.createElement("a");
       const stamp = new Date().toISOString().split("T")[0];
       a.href = url;
-      a.download = `lael-backup-${stamp}.json`;
+      a.download = `primeloan-backup-${stamp}.json`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -937,7 +937,7 @@ export default function SystemManagementHubPage() {
                 <label className="block text-xs font-semibold text-slate-600 mb-1.5">Receipt Header Title</label>
                 <input
                   type="text"
-                  value={settings.receiptHeaderTitle ?? "LAEL Investment"}
+                  value={settings.receiptHeaderTitle ?? "Prime Loan"}
                   onChange={(e) => updateSetting("receiptHeaderTitle", e.target.value)}
                   className="w-full px-3 py-2 border border-slate-200 rounded-lg text-sm"
                 />

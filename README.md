@@ -1,6 +1,6 @@
-# Microfinance Management System
+# Prime Loan Management System
 
-A full-stack Microfinance Management System built with separate Next.js applications for Frontend and Backend.
+A full-stack Prime Loan Management System built with separate Next.js applications for Frontend and Backend.
 
 ## Architecture
 

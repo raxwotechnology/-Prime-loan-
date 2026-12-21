@@ -81,7 +81,7 @@ export function DashboardShell({
               >
                 <img
                   src="/images/logo.jpg"
-                  alt="LAEL Investment Logo"
+                  alt="Prime Loan Logo"
                   className="w-full h-full object-cover"
                 />
               </Link>

@@ -312,7 +312,7 @@ function TodaysCollectionsPageContent() {
     pdf.setFontSize(18);
     pdf.setFont('helvetica', 'bold');
     pdf.setTextColor(5, 150, 105);
-    pdf.text('LAEL Investment', pageWidth / 2, y, { align: 'center' });
+    pdf.text('Prime Loan', pageWidth / 2, y, { align: 'center' });
     y += 6;
     pdf.setFontSize(10);
     pdf.setFont('helvetica', 'normal');
@@ -519,7 +519,7 @@ function TodaysCollectionsPageContent() {
     pdf.setFontSize(18);
     pdf.setFont('helvetica', 'bold');
     pdf.setTextColor(5, 150, 105);
-    pdf.text('LAEL Investment', pageWidth / 2, y, { align: 'center' });
+    pdf.text('Prime Loan', pageWidth / 2, y, { align: 'center' });
     y += 6;
     pdf.setFontSize(10);
     pdf.setFont('helvetica', 'normal');

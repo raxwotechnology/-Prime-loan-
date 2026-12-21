@@ -666,7 +666,7 @@ function EmployeeCollectPaymentContent() {
     if (!savedReceipt) return;
     const text = `
 ═══════════════════════════════════════════════════════════════
-          LAEL Investment
+          Prime Loan
           මයික්‍රෝෆයිනෑන්ස් පද්ධතිය
 ═══════════════════════════════════════════════════════════════
 ගෙවීම් බිල්පත / PAYMENT RECEIPT
@@ -728,7 +728,7 @@ function EmployeeCollectPaymentContent() {
   const generateReceiptContent = (collection: any) => {
     return `
 ═══════════════════════════════════════════════════════════════
-          LAEL Investment
+          Prime Loan
           මයික්‍රෝෆයිනෑන්ස් පද්ධතිය
 ═══════════════════════════════════════════════════════════════
 ගෙවීම් බිල්පත / PAYMENT RECEIPT
@@ -818,7 +818,7 @@ function EmployeeCollectPaymentContent() {
 
       doc.setFont("helvetica", "bold");
       doc.setFontSize(13);
-      doc.text("LAEL Investment", pageWidth / 2, y, { align: "center" });
+      doc.text("Prime Loan", pageWidth / 2, y, { align: "center" });
       y += 5;
       doc.setFontSize(9.5);
       doc.setFont("helvetica", "normal");

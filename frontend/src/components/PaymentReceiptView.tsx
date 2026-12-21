@@ -90,7 +90,7 @@ export async function downloadReceiptPdf(
 
   doc.setFont("helvetica", "bold");
   doc.setFontSize(isThermal ? 14 : 18);
-  doc.text("LAEL Investment", pageWidth / 2, y, { align: "center" });
+  doc.text("Prime Loan", pageWidth / 2, y, { align: "center" });
   y += isThermal ? 5.5 : 7;
   doc.setFontSize(isThermal ? 10 : 12.5);
   doc.setFont("helvetica", "normal");
@@ -216,7 +216,7 @@ export function printReceiptBill(
 <body>
   <div class="header">
     <img src="${logoUrl}" alt="Logo" class="logo" />
-    <p class="company">LAEL Investment</p>
+    <p class="company">Prime Loan</p>
     <p class="title">PAYMENT RECEIPT</p>
   </div>
 
@@ -328,12 +328,12 @@ export function PaymentReceiptView({
           <div className="w-12 h-12 mx-auto rounded-full bg-white border border-black overflow-hidden">
             <img
               src="/images/logo.jpg"
-              alt="LAEL Investment Logo"
+              alt="Prime Loan Logo"
               className="w-full h-full object-cover grayscale contrast-125"
             />
           </div>
           <h3 className="text-lg font-extrabold text-black tracking-tight">
-            LAEL Investment
+            Prime Loan
           </h3>
           <p className="text-xs font-bold uppercase tracking-wider text-black">
             PAYMENT RECEIPT

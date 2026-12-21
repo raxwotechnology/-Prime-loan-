@@ -437,7 +437,7 @@ export default function AdminDashboardPage() {
 
   return (
     <DashboardShell
-      title="LAEL Investment Admin"
+      title="Prime Loan Admin"
       subtitle="Manage your finance operations"
       roleLabel="Admin"
       homeHref="/admin"
