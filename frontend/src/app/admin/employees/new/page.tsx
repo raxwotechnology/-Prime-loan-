@@ -187,7 +187,7 @@ export default function AddEmployeePage() {
               </div>
               <div>
                 <label className="block font-semibold text-slate-600 mb-1">Email</label>
-                <input type="email" name="contactEmail" placeholder="saman@microfinance.lk" className="w-full px-3 py-2 rounded-xl border border-slate-200" />
+                <input type="email" name="contactEmail" placeholder="saman@primeloan.lk" className="w-full px-3 py-2 rounded-xl border border-slate-200" />
               </div>
               <div>
                 <label className="block font-semibold text-slate-600 mb-1">Residential Address</label>
@@ -229,7 +229,7 @@ export default function AddEmployeePage() {
                   type="email"
                   name="email"
                   required
-                  placeholder="saman@microfinance.lk"
+                  placeholder="saman@primeloan.lk"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="w-full px-3 py-2 rounded-xl border border-slate-200"

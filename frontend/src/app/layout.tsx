@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Prime Loan · Modern Finance & Loan Operations",
   description:
-    "Unified microfinance management platform for loans, daily collections, field officers, and customer accounts.",
+    "Unified Prime Loan management platform for loans, daily collections, field officers, and customer accounts.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

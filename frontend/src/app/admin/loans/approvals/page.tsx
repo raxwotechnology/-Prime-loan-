@@ -52,7 +52,7 @@ export default function LoanApprovalsPage() {
           customerMongoId: l.customerId?._id || "",
           customerId: l.customerId?.customerId || l.customerId?._id || "-",
           customerName: l.customerId?.fullName || "Unknown Customer",
-          product: l.loanProductId?.name || l.notes?.split("|")[0]?.trim() || "Microfinance Loan",
+          product: l.loanProductId?.name || l.notes?.split("|")[0]?.trim() || "Prime Loan",
           requestedAmount: l.principalAmount ?? 0,
           durationDays: l.durationDays ?? 60,
           assignedEmployee: l.assignedEmployeeId?.name || "Unassigned",
